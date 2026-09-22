@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace League\Flysystem\PhpseclibV3;
 
-use phpseclib3\Net\SFTP;
+use phpseclib4\Net\SFTP;
 use PHPUnit\Framework\TestCase;
 use Throwable;
 
@@ -23,7 +23,7 @@ use function str_split;
 /**
  * @group sftp
  * @group sftp-connection
- * @group phpseclib3
+ * @group phpseclib4
  */
 class SftpConnectionProviderTest extends TestCase
 {

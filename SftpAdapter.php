@@ -24,7 +24,7 @@ use League\Flysystem\UnixVisibility\PortableVisibilityConverter;
 use League\Flysystem\UnixVisibility\VisibilityConverter;
 use League\MimeTypeDetection\FinfoMimeTypeDetector;
 use League\MimeTypeDetection\MimeTypeDetector;
-use phpseclib3\Net\SFTP;
+use phpseclib4\Net\SFTP;
 use Throwable;
 
 use function rtrim;

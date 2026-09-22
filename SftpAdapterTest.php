@@ -13,13 +13,13 @@ use League\Flysystem\UnableToMoveFile;
 use League\Flysystem\UnableToReadFile;
 use League\Flysystem\UnableToWriteFile;
 use League\Flysystem\Visibility;
-use phpseclib3\Net\SFTP;
+use phpseclib4\Net\SFTP;
 
 use function class_exists;
 
 /**
  * @group sftp
- * @group phpseclib3
+ * @group phpseclib4
  */
 class SftpAdapterTest extends FilesystemAdapterTestCase
 {

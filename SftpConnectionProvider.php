@@ -5,11 +5,11 @@ declare(strict_types=1);
 namespace League\Flysystem\PhpseclibV3;
 
 use League\Flysystem\FilesystemException;
-use phpseclib3\Crypt\Common\AsymmetricKey;
-use phpseclib3\Crypt\PublicKeyLoader;
-use phpseclib3\Exception\NoKeyLoadedException;
-use phpseclib3\Net\SFTP;
-use phpseclib3\System\SSH\Agent;
+use phpseclib4\Crypt\Common\AsymmetricKey;
+use phpseclib4\Crypt\PublicKeyLoader;
+use phpseclib4\Exception\NoKeyLoadedException;
+use phpseclib4\Net\SFTP;
+use phpseclib4\System\SSH\Agent;
 use Throwable;
 
 use function base64_decode;

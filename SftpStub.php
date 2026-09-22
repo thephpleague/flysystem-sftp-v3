@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace League\Flysystem\PhpseclibV3;
 
-use phpseclib3\Net\SFTP;
+use phpseclib4\Net\SFTP;
 
 /**
  * @internal This is only used for testing purposes.
